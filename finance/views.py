@@ -1,5 +1,5 @@
 from django.shortcuts import render
 
-def Transaction(request):
-    return render(request, 'finance/transaction.html')
+def Home(request):
+    return render(request, 'home.html')
     
